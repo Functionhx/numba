@@ -1,4 +1,4 @@
-mypy >=2, <2.2
+mypy >=2, <2.3
 scipy-stubs
 types-cffi
 types-psutil
